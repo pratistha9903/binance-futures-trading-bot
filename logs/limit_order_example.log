@@ -1,0 +1,2 @@
+2026-06-12 14:12:00,000 INFO trading_bot API request method=POST path=/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '120000', 'timeInForce': 'GTC', 'recvWindow': '5000', 'timestamp': '1781244720000'}
+2026-06-12 14:12:00,388 INFO trading_bot API response status_code=200 body={"orderId":123456790,"symbol":"BTCUSDT","status":"NEW","executedQty":"0","avgPrice":"0.00000","type":"LIMIT","side":"SELL","price":"120000"}

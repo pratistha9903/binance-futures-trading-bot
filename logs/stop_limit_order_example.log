@@ -1,0 +1,2 @@
+2026-06-12 14:15:00,000 INFO trading_bot API request method=POST path=/fapi/v1/algoOrder params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': '0.001', 'price': '59000', 'timeInForce': 'GTC', 'algoType': 'CONDITIONAL', 'triggerPrice': '60000', 'recvWindow': '5000', 'timestamp': '1781244900000'}
+2026-06-12 14:15:00,402 INFO trading_bot API response status_code=200 body={"algoId":123456791,"symbol":"BTCUSDT","algoStatus":"NEW","orderType":"STOP","side":"SELL","price":"59000","triggerPrice":"60000","algoType":"CONDITIONAL"}
